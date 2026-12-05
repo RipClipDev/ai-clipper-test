@@ -1,0 +1,22 @@
+tool,clip_start,clip_end,moment_hit,note
+RipClip,4:33:37,4:34:32,1,
+RipClip,4:44:33,4:45:19,,
+RipClip,4:45:49,4:46:55,3,
+RipClip,4:46:55,4:47:45,,
+RipClip,4:47:45,4:48:31,,
+RipClip,4:52:25,4:53:15,,
+Clipzula,4:32:32,,1,start time from Clipzula's page; clips are 16 to 30 s
+Clipzula,4:33:38,,1,
+Clipzula,4:45:32,,,
+Clipzula,4:50:27,,,
+Clipzula,4:50:47,,,
+Clipzula,4:52:38,,,
+Clipzula,4:56:34,,,
+Clipzula,4:58:59,,4,
+Klap,4:34:08,,1,placed by matching the clip's words to a transcript; clips are 17 to 22 s
+Klap,4:50:29,,,
+Klap,4:50:58,,,
+Klap,4:51:38,,,
+OpusClip,,,1,30 clips (20.3 min) placed by transcript; only the hits are listed; one clip overlaps moment 1
+OpusClip,~4:46:16,,3,overlaps moment 3 by about 12 s
+OpusClip,4:57:55,4:59:26,4,
