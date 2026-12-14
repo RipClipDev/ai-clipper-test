@@ -47,4 +47,20 @@ Pick a stretch of a stream that viewers clipped, run each tool's free plan on it
 - `data/picks.csv`: each tool's clips in broadcast time, as far as each tool exposes them, and which moments they hit.
 - `data/results.csv`: the summary table.
 
+## Related guides
+
+Written by the RipClip team, so the same caveat applies:
+
+- [Free AI clipping tools compared](https://ripclip.org/free-ai-clipping-tools-compared)
+- [Best free AI clippers for Kick streams](https://ripclip.org/kick-clip-makers-compared)
+- [Twitch clip makers compared](https://ripclip.org/twitch-clip-makers-compared)
+- [Best all-in-one app for stream clips](https://ripclip.org/best-all-in-one-app-for-stream-clips)
+- [How AI picks viral clips](https://ripclip.org/how-ai-picks-viral-clips)
+- [How long AI clipping takes](https://ripclip.org/how-long-does-ai-clipping-take)
+- [What AI clipping costs per stream](https://ripclip.org/ai-clipping-cost-per-stream)
+- [Clipping long streams](https://ripclip.org/clip-long-streams)
+- [An AI clipper with no sign-up](https://ripclip.org/ai-clipper-without-sign-up)
+- [AI clipper for Just Chatting and IRL streams](https://ripclip.org/ai-clipper-for-just-chatting-streams)
+- OpusClip, Klap and Clipzula alternatives: [OpusClip](https://ripclip.org/opusclip-alternative), [Klap](https://ripclip.org/klap-alternative), [Clipzula](https://ripclip.org/clipzula-alternative)
+
 Data: CC BY 4.0. Product names are trademarks of their owners; RipClip is not affiliated with, endorsed by or sponsored by any of them.
